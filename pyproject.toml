@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "http-traps"
+version = "0.1.0"
+description = "Scan Python for HTTP client mistakes that hang forever, silently accept errors, or leak secrets"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+http-traps = "http_traps.cli:main"
+
+[tool.setuptools]
+packages = ["http_traps"]
